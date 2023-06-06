@@ -1,8 +1,8 @@
 データのセットアップ
 ```
 $ cd gene_data/
-$ ln -s path/to/blast.scores
-$ ln -s path/to/gene_info
+$ ln -s path/to/blast.scores blast.scores
+$ ln -s path/to/gene_info gene_info
 ```
 
 CentOS 7だと、sqlite3モジュールのバージョンを下げないといけなかった.
